@@ -27,8 +27,5 @@ jobs:
       - name: Run Test
         run: npm test
 
-      - name: Run Application
-        run: node app.js
-
       - name: Build Docker Image
         run: docker build -t github-actions-demo .
